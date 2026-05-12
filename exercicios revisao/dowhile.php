@@ -8,17 +8,28 @@
 </head>
 
 <body>
+    <p>
 
-    <?php
+        <?php
 
-    function soma(...$numeros) //aceita vários valores
-    {
-        return array_sum($numeros); //soma todos os valores
-    }
+        $n = 1;
+
+        do {
+            echo $n . "<br>";
+            $n++;
+        } while ($n <= 10)
 
 
-    echo soma(1, 2, 3, 4);
-    ?>
+
+
+
+        ?>
+
+
+
+
+    </p>
+
 
 </body>
 
